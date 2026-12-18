@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<title>Example lab topology: Juice Shop in Docker on one laptop</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker><marker id="x" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9"><path d="M1 1L9 9M9 1L1 9" stroke="#b91c1c" stroke-width="2"/></marker></defs>
+<rect width="1100" height="640" fill="#ffffff"/>
+<text x="30" y="34" font-size="20" font-weight="700" fill="#1e1b4b">Example lab topology: Juice Shop in Docker on one laptop</text>
+<text x="30" y="56" font-size="13" fill="#475569">A different lab from yours, drawn as an example. Dashed red: the isolation boundary nothing crosses while testing.</text>
+<rect x="30" y="80" width="700" height="470" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<text x="44" y="101" font-size="13" font-weight="600" fill="#475569">Laptop: Windows 11, firewall on for all profiles</text>
+<rect x="330" y="270" width="370" height="250" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.6"/>
+<text x="344" y="291" font-size="13" font-weight="600" fill="#475569">Docker Desktop</text>
+<rect x="60" y="130" width="220" height="70" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="170.0" y="162.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Firefox profile "Lab"</text>
+<text x="170.0" y="179.0" font-size="11.5" fill="#475569" text-anchor="middle">no sync, no saved passwords</text>
+<rect x="60" y="300" width="220" height="70" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="170.0" y="332.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">OWASP ZAP proxy</text>
+<text x="170.0" y="349.0" font-size="11.5" fill="#475569" text-anchor="middle">listens on 127.0.0.1:8080</text>
+<rect x="380" y="130" width="290" height="70" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.4"/>
+<text x="525.0" y="162.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Published port</text>
+<text x="525.0" y="179.0" font-size="11.5" fill="#475569" text-anchor="middle">127.0.0.1:3001 (loopback only)</text>
+<rect x="380" y="380" width="290" height="80" rx="14" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="525.0" y="417.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Juice Shop container</text>
+<text x="525.0" y="434.0" font-size="11.5" fill="#475569" text-anchor="middle">port 3000 inside the container</text>
+<polyline points="170,200 170,300" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="178" y="255" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">all lab traffic</text>
+<polyline points="280,335 310,335 310,165 380,165" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="318" y="250" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">HTTP</text>
+<polyline points="525,200 525,380" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="535" y="300" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">-p 127.0.0.1:3001:3000</text>
+<rect x="20" y="70" width="720" height="490" rx="18" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="30" y="578" font-size="12" fill="#b91c1c" text-anchor="start" font-weight="700">Isolation boundary</text>
+<rect x="820" y="110" width="240" height="70" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="940.0" y="142.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Wi-Fi router</text>
+<text x="940.0" y="159.0" font-size="11.5" fill="#475569" text-anchor="middle">home or hostel network</text>
+<rect x="820" y="290" width="240" height="70" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="940.0" y="322.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Phone on the same Wi-Fi</text>
+<text x="940.0" y="339.0" font-size="11.5" fill="#475569" text-anchor="middle">phone test device</text>
+<rect x="820" y="450" width="240" height="70" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="940.0" y="482.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Internet</text>
+<text x="940.0" y="499.0" font-size="11.5" fill="#475569" text-anchor="middle">public sites, Juice Shop demo</text>
+<polyline points="820,325 680,165" fill="none" stroke="#b91c1c" stroke-width="1.6" marker-end="url(#x)" stroke-dasharray="6 5"/>
+<text x="770" y="232" font-size="12" fill="#b91c1c" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4">cannot open :3001 (checked)</text>
+<polyline points="700,485 820,485" fill="none" stroke="#b91c1c" stroke-width="1.6" marker-end="url(#x)" stroke-dasharray="6 5"/>
+<text x="760" y="476" font-size="12" fill="#b91c1c" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4">never a target</text>
+<polyline points="740,145 820,145" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<text x="780" y="135" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400">updates only</text>
+<text x="30" y="600" font-size="12" fill="#334155" text-anchor="start" font-weight="400">Checks: docker ps shows 127.0.0.1:3001-&gt;3000/tcp; check-isolation.js 3001 all PASS; phone test fails to load.</text>
+<text x="30" y="624" font-size="12" fill="#64748b">EdVyro project pack. Fictional example for practice.</text>
+</svg>

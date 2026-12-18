@@ -1,0 +1,14 @@
+%% Lab topology template (Mermaid). Paste into https://mermaid.live or a Markdown file on GitHub, then edit.
+%% Keep every address real for YOUR lab: 127.0.0.1, or your host-only range.
+flowchart LR
+  subgraph host["My computer: [OS and version], firewall ON"]
+    browser["Browser profile: Lab"]
+    proxy["OWASP ZAP proxy (optional): 127.0.0.1:8080"]
+    target["Practice target: Vidyanta Notice Board, 127.0.0.1:4871"]
+  end
+  router["Home or hostel Wi-Fi router"]
+  phone["My phone, same Wi-Fi"]
+  internet(("Internet"))
+  browser --> proxy --> target
+  host --- router --- internet
+  phone -. "phone test: cannot open :4871" .-> target

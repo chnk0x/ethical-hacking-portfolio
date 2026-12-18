@@ -1,0 +1,8 @@
+Isolation check, 2026-12-18T08:09:08.303Z
+Ports: 4871
+This computer's network addresses: 192.168.190.129
+
+PASS  127.0.0.1:4871 answers (the lab is running)
+PASS  192.168.190.129:4871 refused on "eth0"
+
+All checks passed: the lab answers only on this computer.
